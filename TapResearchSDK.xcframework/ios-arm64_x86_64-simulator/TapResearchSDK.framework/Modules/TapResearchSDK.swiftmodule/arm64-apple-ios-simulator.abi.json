@@ -9019,7 +9019,7 @@
       "kind": "StringLiteral",
       "offset": 777,
       "length": 7,
-      "value": "\"3.7.6\""
+      "value": "\"3.7.7\""
     },
     {
       "filePath": "\/Users\/jeroen\/ios-sdk-internal\/TapResearchSDK\/TapResearchSDK\/Private\/Config.swift",
@@ -9451,7 +9451,7 @@
     {
       "filePath": "\/Users\/jeroen\/ios-sdk-internal\/TapResearchSDK\/TapResearchSDK\/Private\/JS Bridge\/Controllers\/TRJSController.swift",
       "kind": "BooleanLiteral",
-      "offset": 12244,
+      "offset": 12346,
       "length": 5,
       "value": "false"
     },
@@ -9591,7 +9591,7 @@
     {
       "filePath": "\/Users\/jeroen\/ios-sdk-internal\/TapResearchSDK\/TapResearchSDK\/Private\/JS Bridge\/Controllers\/Display\/TRWebViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 14654,
+      "offset": 15543,
       "length": 4,
       "value": "true"
     },
