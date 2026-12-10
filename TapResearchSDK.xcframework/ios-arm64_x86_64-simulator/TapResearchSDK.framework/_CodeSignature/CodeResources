@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/TapResearchSDK-Swift.h</key>
 		<data>
-		G+8G5YqO9yxbHOnuv3BEB8IHuKY=
+		dKzri+LctmTdhYH5pVvLp0iKthY=
 		</data>
 		<key>Headers/TapResearchSDK.h</key>
 		<data>
@@ -18,51 +18,51 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		68tF8zgS4Wj5+q7jzOlMWeaXF7E=
+		pdgqP90ra8eqSGIDwj20ov7RpiE=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		PrvlHHrBfGmsPfeVjHZHXCn23WM=
+		0ONvzU41Bl2wruBfJWlNhjSfntY=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		q/GurwIM0RNY3iSbqJc4bNHuPpU=
+		o2IuansnOPA35d1NoHQZI58E8e8=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		b+PDEU0s/Q15YQ6BfVr4FW87GBM=
+		8R6Ur4hMDzh7OGTVjPZILJ0ynWU=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		q/GurwIM0RNY3iSbqJc4bNHuPpU=
+		o2IuansnOPA35d1NoHQZI58E8e8=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		UskbrKSA+QI94b9Mbtxg1yNFK8I=
+		9j2R0m9HU+JeCMEibz25U7oNzvk=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		PrvlHHrBfGmsPfeVjHZHXCn23WM=
+		0ONvzU41Bl2wruBfJWlNhjSfntY=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		uJH69Sx9zXrmlEYYp5IK6UiOod8=
+		ptKDJHv0u38AaXWBXmdpo5ZaClg=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		5Cv1ZHuifletxbwDJ7Tt/YKImTY=
+		jQxY9j9lHRWmspOe0mghG28zm1c=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		uJH69Sx9zXrmlEYYp5IK6UiOod8=
+		ptKDJHv0u38AaXWBXmdpo5ZaClg=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		TJZhKW8XJ1/HKo3tVAXt5C9WDkg=
+		RZiHyqE+95IJydVttb7aGKq5er4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		v0sF2imoo4ROtUdt4KoJ7clm3l0=
+		gVJLg9S2O1ZgHgHcdKyXkdG7MKY=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -82,7 +82,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oeCycrCQiee3ipRCT9AS7JIuok2ki7RhNUtnaHOLNJU=
+			BY3df5vcAYi60g55cc/xKuOJH9+PjDCvCQT5rtQrn5I=
 			</data>
 		</dict>
 		<key>Headers/TapResearchSDK.h</key>
@@ -96,77 +96,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CIeS0Ou+r3Jm3dO7+Bv5DO7y+TxfqOxum9RY6ZsnVBI=
+			RU3CO/iWrJ9XXHIvsiryQr7InNWwF1CFO0KLinmYkVE=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zUG+LN6vZDSbRzlvS+2xw391SBKECkbAj+y6ptUciQc=
+			R2Hk7wQtbVQe1OzlifwUuiXi7htPLiA56doCi9Oh01c=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UknhWzUV993HRJgpvBXRFVt2z6cpKwTy1FlqLBYv2rI=
+			pWs4ccRB42Goz7yMs790GG6WHQJ+qwVmx+7rGqvxllM=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zUG+LN6vZDSbRzlvS+2xw391SBKECkbAj+y6ptUciQc=
+			R2Hk7wQtbVQe1OzlifwUuiXi7htPLiA56doCi9Oh01c=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aKrHBA+lAIr+jR8C87yd55fCALuRNpFY+JAbCqu4mZw=
+			n2xOIVeqfBRMxlBwzgvAU3QcJrv+ObGpEhSXAcrugZ4=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CIeS0Ou+r3Jm3dO7+Bv5DO7y+TxfqOxum9RY6ZsnVBI=
+			RU3CO/iWrJ9XXHIvsiryQr7InNWwF1CFO0KLinmYkVE=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Byv7ssnvz2/wYe19YtLe2IsDgtHEkRVhthlBwMSO4fI=
+			Hq2jJFtz42L43vUm2dcEUiEYv7xoaCcoqn3h6vn5ghw=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d+x98nBAk3ABQIoGizBAc/PpiHWcU65Z41r95merxlE=
+			H21ek19rNTOY5wYrg9LgXph7yg5WI9lbYmK9ZSPiZxA=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Byv7ssnvz2/wYe19YtLe2IsDgtHEkRVhthlBwMSO4fI=
+			Hq2jJFtz42L43vUm2dcEUiEYv7xoaCcoqn3h6vn5ghw=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xqjqPBih5W76QOhKOpQD3MYGdemt38CZwV/u5TxvppI=
+			uA+tTsTJtLCMfuqiQ837K1xL194AV7W3kOpDe8RDYCI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			G6+QNTFkRXzssgTG5DpdO57pKq6rsvceuy4qgG416QE=
+			hQx0k1r2GhiGemOgJIka5f3eVuUf9LZoBSwKIMeuG44=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
