@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/TapResearchSDK-Swift.h</key>
 		<data>
-		dKzri+LctmTdhYH5pVvLp0iKthY=
+		pT+9zKWSuoAhDMqbDXNM70AhYCI=
 		</data>
 		<key>Headers/TapResearchSDK.h</key>
 		<data>
@@ -18,15 +18,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		pdgqP90ra8eqSGIDwj20ov7RpiE=
+		/p/M7y7+7cH6Rf7yx2c7nh6AQdk=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		0ONvzU41Bl2wruBfJWlNhjSfntY=
+		0dpK5mQQucI1M48dnpy/9vEdswo=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		o2IuansnOPA35d1NoHQZI58E8e8=
+		4d3zFb5k4ExxUXkDexoplnOiFb4=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -34,19 +34,19 @@
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		o2IuansnOPA35d1NoHQZI58E8e8=
+		4d3zFb5k4ExxUXkDexoplnOiFb4=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		9j2R0m9HU+JeCMEibz25U7oNzvk=
+		66FbxFccW+MehMJzqAdDwWgHMQ8=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		0ONvzU41Bl2wruBfJWlNhjSfntY=
+		0dpK5mQQucI1M48dnpy/9vEdswo=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ptKDJHv0u38AaXWBXmdpo5ZaClg=
+		CZkZKY8lI6V+gg1vo+wRhUpSOCE=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -54,11 +54,11 @@
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ptKDJHv0u38AaXWBXmdpo5ZaClg=
+		CZkZKY8lI6V+gg1vo+wRhUpSOCE=
 		</data>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		RZiHyqE+95IJydVttb7aGKq5er4=
+		VEsToLOVD0pLZrLWA6uBq5Y9OL0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -82,7 +82,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BY3df5vcAYi60g55cc/xKuOJH9+PjDCvCQT5rtQrn5I=
+			OnA79WQABO691hXPWmZ8nW/ewaJP0n8u/VQbrgybPeU=
 			</data>
 		</dict>
 		<key>Headers/TapResearchSDK.h</key>
@@ -96,14 +96,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RU3CO/iWrJ9XXHIvsiryQr7InNWwF1CFO0KLinmYkVE=
+			LAP2Rc/bkBneu2Qaxkz+ElrjUrR2L8fQM1KzNqQkllc=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R2Hk7wQtbVQe1OzlifwUuiXi7htPLiA56doCi9Oh01c=
+			DEPVW6roipcd/EM1B9kqvuSIJ3Yy3a4GFkYOkE4fG3M=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -117,28 +117,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			R2Hk7wQtbVQe1OzlifwUuiXi7htPLiA56doCi9Oh01c=
+			DEPVW6roipcd/EM1B9kqvuSIJ3Yy3a4GFkYOkE4fG3M=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			n2xOIVeqfBRMxlBwzgvAU3QcJrv+ObGpEhSXAcrugZ4=
+			NA/xu91iOxvqbSsmjr+AAWbsdXW2t6nN2woBH4FdId8=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RU3CO/iWrJ9XXHIvsiryQr7InNWwF1CFO0KLinmYkVE=
+			LAP2Rc/bkBneu2Qaxkz+ElrjUrR2L8fQM1KzNqQkllc=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Hq2jJFtz42L43vUm2dcEUiEYv7xoaCcoqn3h6vn5ghw=
+			XnGsO2sZtWu1hJovpBs6lg6UloBkL7f5wqpxxLP25b4=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -152,14 +152,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Hq2jJFtz42L43vUm2dcEUiEYv7xoaCcoqn3h6vn5ghw=
+			XnGsO2sZtWu1hJovpBs6lg6UloBkL7f5wqpxxLP25b4=
 			</data>
 		</dict>
 		<key>Modules/TapResearchSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uA+tTsTJtLCMfuqiQ837K1xL194AV7W3kOpDe8RDYCI=
+			qNGMWy9nnyvw4/plgxyMb7k72jHU+SRtGudpbBtN29Q=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

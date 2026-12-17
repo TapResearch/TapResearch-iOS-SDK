@@ -445,6 +445,7 @@ SWIFT_CLASS("_TtC14TapResearchSDK8TRReward")
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
+@class NSNumber;
 /// <hr/>
 /// <hr/>
 SWIFT_CLASS("_TtC14TapResearchSDK8TRSurvey")
@@ -459,6 +460,8 @@ SWIFT_CLASS("_TtC14TapResearchSDK8TRSurvey")
 @property (nonatomic, readonly) double preSaleRewardAmount;
 @property (nonatomic, readonly, copy) NSString * _Nullable saleEndDate;
 @property (nonatomic, readonly, copy) NSString * _Nullable category;
+@property (nonatomic, readonly, strong) NSNumber * _Nullable epc;
+@property (nonatomic, readonly, strong) NSNumber * _Nullable conversionRate;
 @end
 
 @protocol TapResearchSDKDelegate;
@@ -1244,6 +1247,7 @@ SWIFT_CLASS("_TtC14TapResearchSDK8TRReward")
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
+@class NSNumber;
 /// <hr/>
 /// <hr/>
 SWIFT_CLASS("_TtC14TapResearchSDK8TRSurvey")
@@ -1258,6 +1262,8 @@ SWIFT_CLASS("_TtC14TapResearchSDK8TRSurvey")
 @property (nonatomic, readonly) double preSaleRewardAmount;
 @property (nonatomic, readonly, copy) NSString * _Nullable saleEndDate;
 @property (nonatomic, readonly, copy) NSString * _Nullable category;
+@property (nonatomic, readonly, strong) NSNumber * _Nullable epc;
+@property (nonatomic, readonly, strong) NSNumber * _Nullable conversionRate;
 @end
 
 @protocol TapResearchSDKDelegate;
