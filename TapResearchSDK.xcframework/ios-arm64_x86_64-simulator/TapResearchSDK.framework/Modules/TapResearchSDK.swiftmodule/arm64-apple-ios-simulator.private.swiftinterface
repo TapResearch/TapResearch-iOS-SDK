@@ -80,6 +80,18 @@ import _SwiftConcurrencyShims
   @objc final public let preSaleRewardAmount: Swift.Double
   @objc final public let saleEndDate: Swift.String?
   @objc final public let category: Swift.String?
+  final public let epc: Swift.Double?
+  final public let conversionRate: Swift.Double?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc(epc) final public var epcNumber: Foundation.NSNumber? {
+    @objc get
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc(conversionRate) final public var conversionRateNumber: Foundation.NSNumber? {
+    @objc get
+  }
+  #endif
   @objc deinit
   final public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
